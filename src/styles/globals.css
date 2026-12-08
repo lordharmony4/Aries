@@ -1,17 +1,14 @@
 /* ===== ARIES® DESIGN SYSTEM: OBSIDIAN FOREST, EMERALD & WARM ALABASTER ===== */
 :root {
-  /* Dark Architectural Surfaces */
   --obsidian: #07110D;
   --forest: #0D1D17;
   --forest-elevated: #132820;
 
-  /* Light Editorial Contrast Surfaces (breaks up dark monotony!) */
   --alabaster: #F6F4EE;
   --alabaster-card: #FFFFFF;
   --ink: #0A1712;
   --ink-muted: #4A5D54;
 
-  /* Text & Emerald Accents */
   --ivory: #F5F7F6;
   --silver: #9FB3A9;
   --emerald: #10B981;
@@ -19,12 +16,10 @@
   --emerald-deep: #059669;
   --emerald-glow: rgba(16, 185, 129, 0.16);
 
-  /* Borders */
   --line: rgba(245, 247, 246, 0.12);
   --line-strong: rgba(16, 185, 129, 0.35);
   --line-light: rgba(10, 23, 18, 0.12);
 
-  /* Typography */
   --font-sans: var(--f-sans), system-ui, -apple-system, sans-serif;
   --font-serif: var(--f-serif), Georgia, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -75,7 +70,6 @@ img, svg { display: block; max-width: 100%; }
 .section { padding-block: var(--space-5); }
 .rule { border-top: 1px solid var(--line); }
 
-/* Light Alabaster Band — creates crisp visual breathing room so the page isn't all black */
 .band-light {
   background: var(--alabaster);
   color: var(--ink);
@@ -105,7 +99,6 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
 .small { font-size: var(--fs-small); }
 .measure { max-width: 39rem; }
 
-/* Eyebrow Pill */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 0.55rem;
   font-family: var(--font-mono); font-size: var(--fs-xs);
@@ -123,7 +116,6 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
   50% { transform: scale(1.25); opacity: 0.7; }
 }
 
-/* Buttons */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
   padding: 0.92rem 1.65rem; border-radius: 999px;
@@ -162,7 +154,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
 }
 .link:hover { border-color: var(--emerald-bright); color: var(--emerald-bright); }
 
-/* ===== HEADER & ROCK-SOLID MOBILE DRAWER (NO OVERLAP!) ===== */
+/* Header & Mobile Drawer */
 .header {
   position: sticky; top: 0; z-index: 900;
   background: rgba(7, 17, 13, 0.92);
@@ -222,7 +214,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
   .menu-btn, .mobile-drawer { display: none !important; }
 }
 
-/* ===== HERO WITH SUBTLE EMERALD AMBIENT MESH ===== */
+/* Hero */
 .hero {
   position: relative;
   padding-top: clamp(2.5rem, 5vw, 4.25rem);
@@ -235,7 +227,6 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
 .hero-grid { display: grid; gap: var(--space-4); align-items: center; }
 .hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.85rem); letter-spacing: -0.04em; line-height: 0.98; }
 
-/* Interactive Floating Stage */
 .stage { position: relative; aspect-ratio: 4 / 3; }
 .stage .card {
   position: absolute; overflow: hidden; border-radius: 16px;
@@ -263,7 +254,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
   .stage { aspect-ratio: 16 / 11; }
 }
 
-/* ===== MAGIC KINETIC MARQUEE STRIP ===== */
+/* Marquee */
 .marquee {
   overflow: hidden;
   border-top: 1px solid var(--line);
@@ -289,7 +280,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
   to { transform: translateX(-50%); }
 }
 
-/* ===== MAGIC SLIDES (INTERACTIVE SPOTLIGHT CAROUSEL) ===== */
+/* Magic Slides */
 .magic-slides {
   position: relative;
   border-radius: 22px;
@@ -342,7 +333,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
 }
 .arrow-btn:hover { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
 
-/* Metrics Strip */
+/* Metrics */
 .metrics {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem;
   padding-block: 2.25rem;
@@ -452,7 +443,6 @@ input:focus, select:focus, textarea:focus {
 .footer .wrap { display: grid; gap: var(--space-3); }
 @media (min-width: 48rem) { .footer .wrap { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
 
-/* Magic Motion Scroll Reveal */
 .reveal {
   opacity: 0;
   transform: translateY(1.5rem) scale(0.985);

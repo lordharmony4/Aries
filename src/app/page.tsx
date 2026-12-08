@@ -17,7 +17,6 @@ const marqueeItems = [
 export default function Home() {
   return (
     <>
-      {/* 1. HERO (Deep Obsidian-Forest + Emerald Glow) */}
       <section className="hero">
         <div className="wrap">
           <div className="hero-grid">
@@ -53,7 +52,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. KINETIC MAGIC MARQUEE */}
       <div className="marquee" aria-hidden="true">
         <div className="marquee-track">
           {[...marqueeItems, ...marqueeItems].map((item, i) => (
@@ -64,7 +62,6 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 3. WARM ALABASTER CONTRAST BAND: MAGIC SLIDES SHOWCASE + METRICS (Breaks up dark surfaces!) */}
       <section className="section band-light" aria-labelledby="work-h">
         <div className="wrap">
           <div
@@ -101,7 +98,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 4. CAPABILITIES (Clean, concise 3-row architectural list) */}
       <section className="section wrap" aria-labelledby="svc-h">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
@@ -126,7 +122,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. DUAL IDENTITY TEASER -> INTERIOR PAGES */}
       <section className="section wrap rule grid2">
         <div>
           <p className="eyebrow">03 / Behind ARIES®</p>
@@ -147,7 +142,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 6. CLOSING CTA */}
       <section className="section wrap rule">
         <p className="eyebrow">04 / Start a Conversation</p>
         <h2 style={{ maxWidth: '16ch' }}>{site.closing.headline}</h2>
