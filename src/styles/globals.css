@@ -455,3 +455,124 @@ input:focus, select:focus, textarea:focus {
   .reveal { opacity: 1; transform: none; }
   .stage .card { transform: none !important; }
 }
+
+/* ===== INTERACTIVE SERVICE PANES ===== */
+.service-panes {
+  border-radius: 22px;
+  border: 1px solid var(--line-strong);
+  background: var(--forest);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.pane-tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--line);
+  background: #091712;
+  scrollbar-width: none;
+}
+.pane-tabs::-webkit-scrollbar { display: none; }
+.pane-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.15rem 1.5rem;
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--line);
+  border-bottom: 2px solid transparent;
+  color: var(--silver);
+  font-family: inherit;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s var(--ease);
+}
+.pane-tab:hover {
+  color: var(--ivory);
+  background: rgba(16, 185, 129, 0.06);
+}
+.pane-tab.active {
+  color: var(--ivory);
+  background: var(--forest);
+  border-bottom-color: var(--emerald);
+}
+.pane-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--emerald-bright);
+}
+.pane-panel {
+  display: grid;
+  gap: 2.5rem;
+  padding: clamp(1.75rem, 4vw, 3.25rem);
+}
+@media (min-width: 58rem) {
+  .pane-panel {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+  }
+}
+.pane-deliverables {
+  background: var(--obsidian);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+.pane-deliverables ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.pane-deliverables li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: var(--fs-small);
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+.pane-deliverables li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* ===== LANDING PAGE PROFILE HEADSHOT & BRIEF BIO CARD ===== */
+.bio-card {
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: center;
+  background: linear-gradient(135deg, var(--forest) 0%, #091812 100%);
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.48);
+}
+@media (min-width: 54rem) {
+  .bio-card {
+    grid-template-columns: 4fr 8fr;
+  }
+}
+.bio-avatar {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid var(--emerald);
+  aspect-ratio: 4 / 4.3;
+  background: var(--obsidian);
+  box-shadow: 0 18px 42px rgba(16, 185, 129, 0.18);
+}
+.bio-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.bio-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.35rem;
+}

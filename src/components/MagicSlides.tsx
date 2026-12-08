@@ -13,7 +13,7 @@ export function MagicSlides() {
     if (paused) return;
     const timer = setInterval(() => {
       setIndex((prev) => (prev + 1) % total);
-    }, 5000);
+    }, 5200);
     return () => clearInterval(timer);
   }, [paused, total]);
 
@@ -21,13 +21,20 @@ export function MagicSlides() {
   const prevSlide = () => setIndex((prev) => (prev - 1 + total) % total);
   const nextSlide = () => setIndex((prev) => (prev + 1) % total);
 
+  const badgeText =
+    current.status === 'live'
+      ? `Live Site · ${current.year}`
+      : current.status === 'showcase'
+      ? `Portfolio Pane · ${current.year}`
+      : 'In the Works · 2026';
+
   return (
     <div
       className="magic-slides"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
-      aria-label="Featured Project Spotlight"
+      aria-label="Featured Work & Discipline Showcase"
     >
       <div className="slide-grid">
         <div className="slide-media">
@@ -44,16 +51,16 @@ export function MagicSlides() {
         <div className="slide-body">
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem' }}>
-              <span className="pill">{current.status === 'live' ? `Live · ${current.year}` : 'In Production · 2026'}</span>
+              <span className={`pill${current.status === 'in-progress' ? ' wip' : ''}`}>{badgeText}</span>
               <span className="mono muted">
                 0{index + 1} / 0{total}
               </span>
             </div>
 
-            <h3 style={{ fontSize: 'clamp(1.5rem, 2.5vw, 2.15rem)', marginBottom: '0.5rem' }}>
+            <h3 style={{ fontSize: 'clamp(1.45rem, 2.4vw, 2.1rem)', marginBottom: '0.45rem' }}>
               {current.title}
             </h3>
-            <p className="tag" style={{ marginBottom: '1rem' }}>
+            <p className="tag" style={{ marginBottom: '0.9rem' }}>
               {current.subtitle}
             </p>
             <p className="muted small">{current.summary}</p>
@@ -61,7 +68,7 @@ export function MagicSlides() {
 
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginTop: '0.5rem' }}>
             <Link href={`/work/${current.slug}`} className="btn dark-btn">
-              Read Case Study
+              {current.status === 'showcase' ? 'Explore Gallery Pane' : 'Read Case Study'}
             </Link>
             {current.liveUrl && (
               <a

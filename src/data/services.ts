@@ -1,5 +1,7 @@
 export type Service = {
   slug: string;
+  num: string;
+  tag: string;
   title: string;
   summary: string;
   value: string;
@@ -9,45 +11,83 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    slug: 'web',
-    title: 'Web Design & Full-Stack Engineering',
-    summary: 'Flagship websites engineered for speed, clarity, and conversion.',
+    slug: 'web-development',
+    num: '01',
+    tag: 'Web Engineering',
+    title: 'Website Development',
+    summary: 'Flagship websites engineered for speed, authority, and conversion.',
     timeline: '2 – 4 Weeks',
     value:
-      'Your website is your highest-leverage digital asset. I design the interface and engineer the production code in one seamless workflow—ensuring crisp responsiveness, sub-second load times, and an unmistakable visual signature.',
+      'Your website is your highest-leverage digital storefront. I architect and code fast, responsive, SEO-ready websites—from personal brand flagships to hospitality and commercial platforms.',
     deliverables: [
-      'Custom Next.js / React or Modern Web Architecture',
-      'Bespoke Landing Pages & Personal Brand Flagships',
-      'Hospitality, Creative & Studio Portfolios',
-      'Technical SEO, Core Web Vitals & Edge Deployment',
+      'Custom Next.js, React & TypeScript Web Builds',
+      'Personal Brand, Agency & Hospitality Websites',
+      'High-Converting Product Landing Pages',
+      'Edge Deployment, Speed Optimization & Technical SEO',
     ],
   },
   {
-    slug: 'ux',
-    title: 'UI/UX Design & Digital Product Systems',
-    summary: 'Editorial interfaces and scalable component libraries.',
+    slug: 'app-development',
+    num: '02',
+    tag: 'Product & Mobile',
+    title: 'App Development',
+    summary: 'Scalable mobile apps and interactive web applications built end-to-end.',
+    timeline: '4 – 8 Weeks',
+    value:
+      'Turning product concepts into intuitive, reliable applications. I build responsive web apps, booking engines, client portals, and cross-platform mobile experiences with clean state architecture.',
+    deliverables: [
+      'Full-Stack Web Applications & SaaS Dashboards',
+      'Cross-Platform Mobile App Interfaces & MVPs',
+      'API Integrations, Auth & Database Workflows',
+      'Interactive Client Portals & Booking Systems',
+    ],
+  },
+  {
+    slug: 'ui-ux-design',
+    num: '03',
+    tag: 'Interface Systems',
+    title: 'UI / UX Design',
+    summary: 'Human-centered user journeys, wireframes, and scalable design systems.',
     timeline: '1 – 3 Weeks',
     value:
-      'Great interfaces feel effortless because every spacing token, typographic scale, and user flow was deliberately solved beforehand. I craft high-contrast design systems that elevate user trust from the first scroll.',
+      'Great interfaces feel effortless because every spacing token, typographic hierarchy, and user flow is solved intentionally. I craft high-contrast UI/UX systems that elevate product trust.',
     deliverables: [
-      'Interactive Figma Prototypes & Wireframes',
-      'Typography, Color & Component Design Systems',
-      'Mobile-First UX Audits & Redesigns',
-      'Micro-Interaction & Motion Choreography',
+      'User Research, Flows & Low/High-Fidelity Wireframes',
+      'Interactive Figma Prototypes & Micro-Interactions',
+      'Design Systems, Component Libraries & Style Guides',
+      'Mobile & Web UX Audits & Interface Overhauls',
     ],
   },
   {
-    slug: 'creator',
-    title: 'Creator Direction & Brand Partnerships (@badlikearies)',
-    summary: 'Cultural storytelling, visual campaigns, and audience reach.',
-    timeline: 'Campaign-Based',
+    slug: 'graphic-design',
+    num: '04',
+    tag: 'Visual Identity',
+    title: 'Graphic Design',
+    summary: 'Distinctive brand identities, campaign posters, and visual collateral.',
+    timeline: '1 – 2 Weeks',
     value:
-      'Leveraging my personal platform @badlikearies, I partner with forward-thinking tech products, lifestyle labels, and creative brands to craft authentic stories that resonate with digitally savvy audiences.',
+      'Visual consistency makes a brand instantly recognizable across every touchpoint. From custom marks and typography systems to launch flyers and social art direction, I design graphics that command a stare.',
     deliverables: [
-      'Sponsored Product Launches & Tech Reviews',
-      'Creative & Visual Direction for Digital Campaigns',
-      'Short-Form Video Storytelling (IG / TikTok / X)',
-      'Brand Ambassadorships & Community Activation',
+      'Logo Marks & Complete Visual Identity Systems',
+      'Event, Music & Commercial Campaign Posters',
+      'Social Media Art Direction & Brand Templates',
+      'Pitch Decks, Packaging & Print-Ready Collateral',
+    ],
+  },
+  {
+    slug: 'others-in-the-works',
+    num: '05',
+    tag: 'Studio Lab · R&D',
+    title: 'Others in the Works',
+    summary: 'Creator partnerships (@badlikearies), AI workflows & experimental builds.',
+    timeline: 'Ongoing / Custom',
+    value:
+      'Beyond core client builds, the ARIES® studio actively ships creator campaigns under @badlikearies, AI-assisted business automations, and upcoming digital products currently in development.',
+    deliverables: [
+      'Influencer & Brand Storytelling (@badlikearies)',
+      'AI-Assisted Workflow & Content Automation Tools',
+      'Upcoming Photographer & Creative Templates (2026)',
+      'Custom Digital Consulting & Rapid Prototyping',
     ],
   },
 ];

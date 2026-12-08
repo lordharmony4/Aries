@@ -42,8 +42,10 @@ export default function CaseStudy({ params }: { params: { slug: string } }) {
           <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className="btn solid">
             Visit Live Website ↗
           </a>
+        ) : p.status === 'showcase' ? (
+          <span className="pill">Discipline Showcase · Ready for Uploads</span>
         ) : (
-          <span className="pill wip">In Production · Launching Soon</span>
+          <span className="pill wip">In the Works · Launching Soon</span>
         )}
       </div>
 

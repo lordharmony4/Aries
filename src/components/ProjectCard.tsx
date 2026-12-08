@@ -5,6 +5,13 @@ import { ProjectVisual } from './ProjectVisual';
 import { Reveal } from './Reveal';
 
 export function ProjectCard({ p }: { p: Project }) {
+  const badgeLabel =
+    p.status === 'live'
+      ? `Live Site · ${p.year}`
+      : p.status === 'showcase'
+      ? `Archive Slot · ${p.year}`
+      : 'In the Works · 2026';
+
   return (
     <Reveal className="pcard">
       <Link href={`/work/${p.slug}`} aria-label={`${p.title}: view project details`}>
@@ -13,9 +20,7 @@ export function ProjectCard({ p }: { p: Project }) {
         </div>
         <div className="pcard-top">
           <h3>{p.title}</h3>
-          <span className={`pill${p.status === 'in-progress' ? ' wip' : ''}`}>
-            {p.status === 'live' ? `Live · ${p.year}` : 'In Production · 2026'}
-          </span>
+          <span className={`pill${p.status === 'in-progress' ? ' wip' : ''}`}>{badgeLabel}</span>
         </div>
         <p className="tag" style={{ marginTop: '0.35rem' }}>
           {site.categories[p.category]}
