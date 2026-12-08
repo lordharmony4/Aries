@@ -225,7 +225,28 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.22; }
     var(--obsidian);
 }
 .hero-grid { display: grid; gap: var(--space-4); align-items: center; }
-.hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.85rem); letter-spacing: -0.04em; line-height: 0.98; }
+.hero h1 {
+  font-size: clamp(2.65rem, 5.6vw, 5.15rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.96;
+}
+.hero h1 .serif {
+  display: inline-block;
+  font-size: 1.08em;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  padding-top: 0.06em;
+}
+.hero .eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+}
+.hero .measure {
+  font-size: clamp(1.02rem, 1.25vw, 1.16rem);
+  line-height: 1.68;
+  color: #B6C7BF;
+}
 
 .stage { position: relative; aspect-ratio: 4 / 3; }
 .stage .card {

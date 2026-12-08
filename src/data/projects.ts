@@ -32,7 +32,7 @@ export const projects: Project[] = [
     tools: ['HTML5 / Modern CSS', 'JavaScript', 'Netlify CI/CD'],
     visual: {
       image: '/projects/ember-and-oak.jpg',
-      alt: 'Ember & Oak hospitality website interface showcase',
+      alt: 'Live preview of Ember & Oak bespoke wood-fired hospitality website (ember-oak-xiqs.netlify.app)',
     },
     highlights: [
       'Atmospheric palette calibrated for upscale hospitality and culinary storytelling',
@@ -71,7 +71,7 @@ export const projects: Project[] = [
     tools: ['Modern CSS', 'JavaScript', 'Responsive Grid', 'Netlify'],
     visual: {
       image: '/projects/lena-okoro.jpg',
-      alt: 'Lena Okoro executive personal brand website interface',
+      alt: 'Live preview of Lena Okoro executive personal brand and advisory website (lena-okoro-ufah.netlify.app)',
     },
     highlights: [
       'Editorial asymmetric grid tailored for personal authority and storytelling',
